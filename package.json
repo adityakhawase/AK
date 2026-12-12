@@ -1,0 +1,27 @@
+{
+  "name": "knockback-portfolio",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "motion": "^15.0.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "vgpu": "^0.6.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.4.1",
+    "@webgpu/types": "^0.1.61",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  }
+}

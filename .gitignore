@@ -1,18 +1,8 @@
-# OS Files
+node_modules/
+dist/
 .DS_Store
-Thumbs.db
-desktop.ini
-
-# Editor directories and files
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# Logs
 *.log
-
-# Temporary files
-*.tmp
-*.temp
+.env
+.env.local
+.env.*.local
+.vite/
